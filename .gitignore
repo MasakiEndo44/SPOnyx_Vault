@@ -1,0 +1,10 @@
+# Antigravity / agent skills (embedded git repo)
+.agents/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
